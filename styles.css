@@ -1,0 +1,72 @@
+/* CSS RESET */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+:root {
+    --color-light-red: #da392a;
+    --color-yellow: #d8a31d;
+    --color-black: #000000;
+    --color-text-main: #ffffff;
+
+}
+
+
+
+body {
+
+}
+
+h1 {
+    color: #da392a;
+}
+
+h2 {
+
+}
+
+h3 {
+
+}
+
+nav {
+
+}
+
+@media print 
+    body {
+      background: white;
+      color: black;
+      font-size: 12pt;
+      line-height: 1.3;
+    }
+
+    

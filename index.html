@@ -10,15 +10,15 @@
    
     <header>
         <div class="logo">
-            <a href="#">logo</a>
+            <a href="#">Prayer with the Pilots</a>
         </div>
         
-        <nav>
+        <nav aria-label="Main Navigation">
             <ul>
                 <li><a href="#">Home</a></li>
                 <li><a href="#">About Us</a></li>
-                <li><a href="#">Events</a></li>
-                <li><a href="#">Contact</a></li>
+                <li><a href="#schedule">Events</a></li>
+                <li><a href="#rsvp">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -38,8 +38,8 @@
                     </div>
                     <div class="event-details">
                         <h3 class="event-title">"Clancy" Album Breakdown</h3>
-                        <p class="event-desc">Gather with us to refelct on lyrics from the album "Clancy" and pray together over our lyrical analysis!</p>
-                        <a href="#" class="event-link">Dates and Times</a>
+                        <p class="event-desc">Gather with us to reflect on lyrics from the album "Clancy" and pray together over our lyrical analysis!</p>
+                        <a href="#schedule" class="event-link">Dates and Times</a>
                     </div>
                 </article>
             </section>
@@ -55,12 +55,99 @@
                     </div>
                     <div class="event-details">
                         <h3 class="event-title">Bake a Pie and Share your Story!</h3>
-                        <p class="event-desc">Join us for our pie contest. Bake a pie and talk about your favorite lyrics and what they mean to you. All are welcome to bake-and to eat!</p>
-                        <a href="#" class="event-link">More Informaton</a>
+                        <p class="event-desc">Join us for our pie contest. Bake a pie and talk about your favorite lyrics and what they mean to you. All are welcome to bake—and to eat!</p>
+                        <a href="#rsvp" class="event-link">More Information</a>
                     </div>
                 </article>
             </section>
         </div>
+
+        <!-- NEW COMPONENT 1: ACCESSIBLE SCHEDULE TABLE -->
+        <section id="schedule" class="capstone-section">
+            <h2>Upcoming Event Schedule</h2>
+            <div class="table-responsive" tabindex="0" role="region" aria-labelledby="schedule-caption">
+                <table>
+                    <caption id="schedule-caption">November 2026 Gathering Dates, Times, and Locations</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Event Name</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Time</th>
+                            <th scope="col">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">"Clancy" Album Breakdown</th>
+                            <td>November 18, 2026</td>
+                            <td>6:30 PM – 8:00 PM</td>
+                            <td>Student Union, Room 204</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Twenty-One Pie-lots Contest</th>
+                            <td>November 18, 2026</td>
+                            <td>8:00 PM – 9:30 PM</td>
+                            <td>Campus Kitchen &amp; Lounge</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">"Trench" Lyric Reflection</th>
+                            <td>November 25, 2026</td>
+                            <td>6:30 PM – 8:00 PM</td>
+                            <td>Student Union, Room 204</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- NEW COMPONENT 2: ACCESSIBLE EVENT RSVP FORM -->
+        <section id="rsvp" class="capstone-section">
+            <h2>Event RSVP &amp; Pie Contest Registration</h2>
+            <p class="form-note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+            
+            <form action="#" method="post" class="rsvp-form" novalidate>
+                <div class="form-group">
+                    <label for="full-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input type="text" id="full-name" name="full-name" required aria-required="true" aria-describedby="name-hint">
+                    <small id="name-hint" class="field-hint">Enter your first and last name for our check-in list.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email-address">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input type="email" id="email-address" name="email-address" required aria-required="true" aria-describedby="email-hint">
+                    <small id="email-hint" class="field-hint">We will only use this to send event reminders.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="event-select">Select Event <span class="required-mark" aria-hidden="true">*</span></label>
+                    <select id="event-select" name="event-select" required aria-required="true">
+                        <option value="">-- Please choose an event --</option>
+                        <option value="clancy">"Clancy" Album Breakdown (Nov 18)</option>
+                        <option value="pielots">Twenty-One Pie-lots Contest (Nov 18)</option>
+                        <option value="trench">"Trench" Lyric Reflection (Nov 25)</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-fieldset">
+                    <legend>Are you bringing a pie for the contest?</legend>
+                    <div class="radio-option">
+                        <input type="radio" id="pie-yes" name="bringing-pie" value="yes">
+                        <label for="pie-yes">Yes, I am baking a pie</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="pie-no" name="bringing-pie" value="no" checked>
+                        <label for="pie-no">No, just coming to listen and eat</label>
+                    </div>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="dietary-notes">Dietary Restrictions or Favorite Lyrics (Optional)</label>
+                    <textarea id="dietary-notes" name="dietary-notes" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Submit RSVP</button>
+            </form>
+        </section>
     </main>
 
     <footer>

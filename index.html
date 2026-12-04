@@ -3,66 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prayer with the Pilots</title>
+    <title>Prayer with the Pilots | Lyric Reflections &amp; Campus Gatherings</title>
+    <meta name="description" content="Join Prayer with the Pilots for Twenty One Pilots album lyric breakdowns, spiritual reflections, upcoming schedule, and the Twenty-One Pie-lots baking contest.">
+    
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Prayer with the Pilots | Lyric Reflections &amp; Campus Gatherings">
+    <meta property="og:description" content="Gather with us to analyze Twenty One Pilots lyrics, share stories, and RSVP for upcoming campus events.">
+    <meta property="og:type" content="website">
+
+    <!-- Structured Data (Schema.org Event) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Event",
+      "name": "Clancy Album Breakdown & Twenty-One Pie-lots Contest",
+      "startDate": "2026-11-18T18:30:00-06:00",
+      "endDate": "2026-11-18T21:30:00-06:00",
+      "eventAttendanceMode": "https://schema.org",
+      "eventStatus": "https://schema.org",
+      "location": {
+        "@type": "Place",
+        "name": "Student Union, Room 204",
+        "address": "Campus Student Union"
+      },
+      "description": "Gather with Prayer with the Pilots to reflect on lyrics from the album Clancy and join the Twenty-One Pie-lots pie baking contest."
+    }
+    </script>
+
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-   
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
     <header>
         <div class="logo">
-            <a href="#">Prayer with the Pilots</a>
+            <a href="#top">Prayer with the Pilots</a>
         </div>
         
         <nav aria-label="Main Navigation">
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#schedule">Events</a></li>
-                <li><a href="#rsvp">Contact</a></li>
+                <li><a href="#featured-events">Featured</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
             </ul>
         </nav>
     </header>
 
-    <!-- Main Content Area -->
-    <main>
-        <h1>Welcome to Prayer with the Pilots!</h1>
-        <p>Hello all!</p>
+    <main id="main-content">
+        <section class="hero" id="top">
+            <h1>Welcome to Prayer with the Pilots!</h1>
+            <p class="lead">A campus community gathering to listen to Twenty One Pilots albums, unpack their lyrics and spiritual themes, and share good food together.</p>
+        </section>
 
-        <h2 class="test-label">Come listen to albums with us to analyze lyrics and their spiritual meanings!</h2>
-        <div class="parent-wrapper narrow-panel">
-            <section class="events-container">
-                <article class="event-card">
-                    <div class="event-date">
-                        <span class="day">18</span>
-                        <span class="month">Nov</span>
-                    </div>
-                    <div class="event-details">
-                        <h3 class="event-title">"Clancy" Album Breakdown</h3>
-                        <p class="event-desc">Gather with us to reflect on lyrics from the album "Clancy" and pray together over our lyrical analysis!</p>
-                        <a href="#schedule" class="event-link">Dates and Times</a>
-                    </div>
-                </article>
-            </section>
-        </div>
+        <section id="featured-events" class="featured-grid" aria-labelledby="featured-heading">
+            <h2 id="featured-heading" class="visually-hidden">Featured Gatherings</h2>
 
-        <h2 class="test-label">Twenty-One Pie-lots Contest!</h2>
-        <div class="parent-wrapper wide-panel">
-            <section class="events-container">
-                <article class="event-card">
-                    <div class="event-date">
-                        <span class="day">18</span>
-                        <span class="month">Nov</span>
-                    </div>
-                    <div class="event-details">
-                        <h3 class="event-title">Bake a Pie and Share your Story!</h3>
-                        <p class="event-desc">Join us for our pie contest. Bake a pie and talk about your favorite lyrics and what they mean to you. All are welcome to bake—and to eat!</p>
-                        <a href="#rsvp" class="event-link">More Information</a>
-                    </div>
-                </article>
-            </section>
-        </div>
+            <div class="event-panel narrow-panel">
+                <h3 class="section-eyebrow">Lyric Analysis &amp; Prayer</h3>
+                <div class="events-container">
+                    <article class="event-card">
+                        <div class="event-date">
+                            <span class="day">18</span>
+                            <span class="month">Nov</span>
+                        </div>
+                        <div class="event-details">
+                            <h4 class="event-title">"Clancy" Album Breakdown</h4>
+                            <p class="event-desc">Gather with us to reflect on lyrics from the album "Clancy" and pray together over our lyrical analysis!</p>
+                            <a href="#schedule" class="event-link">Dates and Times</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
 
-        <!-- NEW COMPONENT 1: ACCESSIBLE SCHEDULE TABLE -->
+            <div class="event-panel wide-panel">
+                <h3 class="section-eyebrow">Twenty-One Pie-lots Contest!</h3>
+                <div class="events-container">
+                    <article class="event-card">
+                        <div class="event-date">
+                            <span class="day">18</span>
+                            <span class="month">Nov</span>
+                        </div>
+                        <div class="event-details">
+                            <h4 class="event-title">Bake a Pie and Share Your Story!</h4>
+                            <p class="event-desc">Join us for our pie contest. Bake a pie and talk about your favorite lyrics and what they mean to you. All are welcome to bake—and to eat!</p>
+                            <a href="#rsvp" class="event-link">RSVP &amp; Enter Contest</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENT 1: ACCESSIBLE SCHEDULE TABLE -->
         <section id="schedule" class="capstone-section">
             <h2>Upcoming Event Schedule</h2>
             <div class="table-responsive" tabindex="0" role="region" aria-labelledby="schedule-caption">
@@ -100,21 +131,21 @@
             </div>
         </section>
 
-        <!-- NEW COMPONENT 2: ACCESSIBLE EVENT RSVP FORM -->
+        <!-- COMPONENT 2: ACCESSIBLE EVENT RSVP FORM -->
         <section id="rsvp" class="capstone-section">
             <h2>Event RSVP &amp; Pie Contest Registration</h2>
-            <p class="form-note">Fields marked with <span aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
+            <p class="form-note">Fields marked with <span class="required-mark" aria-hidden="true">*</span><span class="visually-hidden">an asterisk</span> are required.</p>
             
-            <form action="#" method="post" class="rsvp-form" novalidate>
+            <form action="#rsvp" method="get" class="rsvp-form">
                 <div class="form-group">
                     <label for="full-name">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
-                    <input type="text" id="full-name" name="full-name" required aria-required="true" aria-describedby="name-hint">
+                    <input type="text" id="full-name" name="full-name" autocomplete="name" required aria-required="true" aria-describedby="name-hint">
                     <small id="name-hint" class="field-hint">Enter your first and last name for our check-in list.</small>
                 </div>
 
                 <div class="form-group">
                     <label for="email-address">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
-                    <input type="email" id="email-address" name="email-address" required aria-required="true" aria-describedby="email-hint">
+                    <input type="email" id="email-address" name="email-address" autocomplete="email" required aria-required="true" aria-describedby="email-hint">
                     <small id="email-hint" class="field-hint">We will only use this to send event reminders.</small>
                 </div>
 
@@ -153,6 +184,5 @@
     <footer>
         <p>&copy; 2026 Prayer with the Pilots. Ruby Dawson, GIT 515.</p>
     </footer>
-
 </body>
 </html>

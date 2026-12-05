@@ -5,8 +5,8 @@ Website for GIT 515
 
 **Author:** Ruby Dawson  
 **Course:** GIT 515  
-**Published Site:** [Insert Live URL Here]  
-**Repository:** [Insert GitHub Repository URL Here]
+**Published Site:** [(file:///C:/Users/rubyt/OneDrive/Documents/GIT-fall2026/Prayer%20with%20the%20Pilots/Prayer_with_the_Pilots/index.html#rsvp)]  
+**Repository:**[(https://github.com/RDawson8/Prayer_with_the_Pilots)]
 
 ## Project Overview
 

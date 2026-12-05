@@ -62,16 +62,17 @@
     text-decoration: none;
   }
 
-  /* High-visibility keyboard focus indicator */
   :is(a, button, input, select, textarea, [tabindex]):focus-visible {
-    outline: 3px solid var(--color-accent-gold);
-    outline-offset: 3px;
+    outline: 3px solid var(--color-text-primary);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--color-accent-gold);
   }
 
   h1 {
     font-size: clamp(1.75rem, 4vw, 2.5rem);
     line-height: 1.2;
     margin-bottom: 0.75rem;
+    color:var(--color-brand-red-dark);
   }
 
   h2 {
@@ -155,6 +156,36 @@
 }
 
 @layer components {
+    .hero {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lead {
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+    max-width: 65ch;
+    margin-inline: auto;
+  }
+
+  .featured-banner {
+    width: 100%;
+    max-width: 900px;
+    margin-inline: auto;
+    border-radius: 8px;
+    overflow: clip;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .featured-banner img {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    object-fit: cover;
+  }
+
   .lead {
     font-size: 1.1rem;
     color: var(--color-text-muted);
@@ -170,10 +201,24 @@
     margin-bottom: 0.6rem;
   }
 
-  /* Container Query Event Card */
   .events-container {
     container-type: inline-size;
     width: 100%;
+
+  .featured-banner {
+    width: 100%;
+    border-radius: 8px;
+    overflow: clip;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+
+  .featured-banner img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
   }
 
   .event-card {
@@ -182,7 +227,7 @@
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: 8px;
-    overflow: hidden;
+    overflow: clip;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
   }
 
@@ -259,7 +304,6 @@
     }
   }
 
-  /* Responsive Accessible Table */
   .table-responsive {
     width: 100%;
     overflow-x: auto;
@@ -301,7 +345,6 @@
     font-weight: 600;
   }
 
-  /* Accessible RSVP Form */
   .form-note {
     margin-bottom: 1.25rem;
     font-size: 0.95rem;
@@ -336,7 +379,7 @@
   .form-group select,
   .form-group textarea {
     padding: 0.65rem 0.75rem;
-    border: 1px solid #767676; /* Meets 3:1 non-text contrast */
+    border: 1px solid #767676;
     border-radius: 4px;
     background-color: var(--color-surface);
     color: var(--color-text-primary);
@@ -417,6 +460,18 @@
 
   .skip-link:focus {
     top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
 
